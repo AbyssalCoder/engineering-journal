@@ -81,3 +81,10 @@
 - LeetCode: https://leetcode.com/
 - Git documentation: https://git-scm.com/doc
 - Python docs: https://docs.python.org/3/
+
+## Resources — 2026-12-02
+
+### Useful links for GitHub Actions
+
+- Docker docs: https://docs.docker.com/
+- Nginx docs: https://nginx.org/en/docs/
