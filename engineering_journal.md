@@ -42,3 +42,9 @@ Found a good resource that explained this clearly.
 
 
 <!-- formatting -->
+
+## 2026-12-03
+
+Quick session on Git Basics today.
+
+The hands-on practice made the theory click.
