@@ -147,3 +147,11 @@ Topics covered today:
 
 
 <!-- fixed typo -->
+
+
+## Update — 2026-12-07
+
+Topics covered today:
+- Subnetting Basics
+- DNS Resolution
+- GitHub Actions
