@@ -249,3 +249,9 @@ This was surprisingly intuitive once I understood the fundamentals.
 Spent some time studying String Manipulation today.
 
 The hands-on practice made the theory click.
+
+## 2026-12-08
+
+Quick session on HTTP today.
+
+Need to practice this more — the edge cases tripped me up.
