@@ -233,3 +233,20 @@ print(binary_search(sorted_arr, 7))  # 3
 ```
 
 Requires sorted input. Time complexity: O(log n).
+
+## Star Pattern — Right Triangle
+
+```python
+n = 5
+for i in range(1, n + 1):
+    print('* ' * i)
+```
+
+Output:
+```
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+```
