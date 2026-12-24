@@ -91,3 +91,12 @@
 
 
 <!-- updated examples -->
+
+## Resources — 2026-12-24
+
+### Useful links for String Questions
+
+- Real Python: https://realpython.com/
+- W3Schools: https://www.w3schools.com/
+- freeCodeCamp: https://www.freecodecamp.org/
+- Docker docs: https://docs.docker.com/
