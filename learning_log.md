@@ -164,3 +164,9 @@ A JSON Web Token has three parts: `header.payload.signature`
 Practiced Factorial with some exercises.
 
 Connecting this to what I learned last week about related concepts.
+
+## 2026-12-27
+
+Spent some time studying Pattern Printing today.
+
+This will be useful for the upcoming project.
